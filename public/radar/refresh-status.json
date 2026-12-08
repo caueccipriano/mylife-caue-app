@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-06T19:03:10.890141+00:00",
-  "sample_refresh": "failed",
+  "attempted_at": "2026-12-08T22:15:56.221141+00:00",
+  "sample_refresh": "success",
   "index_refresh": "partial",
   "degraded": true,
   "notice": "An attempted refresh may fail. Existing documents retain their original successful data timestamp. Source PNCP always prevails."
